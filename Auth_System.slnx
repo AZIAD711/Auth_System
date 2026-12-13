@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Auth_System/Auth_System.vcxproj" Id="7007cd1c-0669-4ddf-af2b-bf8511a14896" />
+</Solution>
